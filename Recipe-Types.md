@@ -1,0 +1,1 @@
+M&A offers several custom recipe types, all of which are datapackable.
