@@ -1,4 +1,4 @@
 ### Sample Recipe
 
 
-## Supported Properties
+### Supported Properties
