@@ -25,7 +25,7 @@ A sample byproduct definition:
       "rolls": 1
    },
    {
-      "item": "mna:vinteum_dust,
+      "item": "mna:vinteum_dust",
       "chance": 0.1,
       "rolls": 3
    }
