@@ -51,9 +51,7 @@ The available parameters are all optional.  They include:
 
 See Ritual Handlers for implementing custom functionality into rituals.
 
-<details>
-
-<summary>Sample Recipes</summary>
+### Sample Recipes
 
 ```json
 {
@@ -195,4 +193,3 @@ See Ritual Handlers for implementing custom functionality into rituals.
 	"createsItem":	"mna:spell"
 }
 ```
-</details>
