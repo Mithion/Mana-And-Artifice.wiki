@@ -14,7 +14,7 @@
 ### Supported Properties
 
 * **type**: Must be "mna:runeforging"
-* **tier**: The block that will be targeted for transmutation.
+* **tier**: The tier of the crafter required to make this recipe.
 * **pattern**: The pattern item (on the bottom) of the runic anvil
 * **material**: Optional. The pattern item (on the top) of the runic anvil.  Defaults to Superheated Vinteum Ingot.
 * **hits**: Optional. The number of bonks required to forge the item.  Defaults to 10.
