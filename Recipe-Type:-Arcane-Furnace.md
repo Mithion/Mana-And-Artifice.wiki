@@ -1,6 +1,4 @@
-<details>
-
-<summary>Sample Recipe</summary>
+### Sample Recipe
 
 ```json
 {
@@ -12,8 +10,6 @@
 	"burnTime": 200	
 }
 ```
-
-</details>
 
 ### Supported Properties
 
