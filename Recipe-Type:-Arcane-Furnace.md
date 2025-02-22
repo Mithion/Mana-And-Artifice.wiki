@@ -1,6 +1,7 @@
 <details>
 
 <summary>Sample Recipe</summary>
+
 ```json
 {
 	"type": "mna:arcane-furnace",
@@ -11,6 +12,7 @@
 	"burnTime": 200	
 }
 ```
+
 </details>
 
 ### Supported Properties
