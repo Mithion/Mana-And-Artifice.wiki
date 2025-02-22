@@ -17,10 +17,6 @@
 			"affinity": "WIND",
 			"amount": 250
 		}
-	],
-	"colors": [
-		13816530,
-		9211020
 	]
 }
 ```
@@ -28,4 +24,9 @@
 ### Supported Properties
 
 * **type**: Must be "mna:eldrin-altar"
-* **output**:
+* **output**: The output item of the craft.
+* **tier**: The tier required to perform the craft.
+* **items**: The required items for the craft.  Can be no more than 9 items.
+* **power_requirements**: An array of eldrin power requirements.  Each one requires "affinity" and "amount" properties.
+* **requiredFaction**: The faction required to perform the craft.  Optional.  Defaults to "mna:none".
+* **byproducts**: Possible byproducts from the craft.  See Common Recipe Properties.
